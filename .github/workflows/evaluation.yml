@@ -37,4 +37,4 @@ jobs:
         working-directory: day16_lab
         env:
           AI_API_KEY: test-key
-        run: uv run pytest -v
+        run: uv run --no-sync pytest -v
