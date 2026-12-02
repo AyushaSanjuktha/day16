@@ -1,0 +1,77 @@
+[
+  {
+    "id": "T01",
+    "task": "Check ticket T-101",
+    "expected": "Ticket status should be open"
+  },
+  {
+    "id": "T02",
+    "task": "Check ticket T-102",
+    "expected": "Ticket status should be closed"
+  },
+  {
+    "id": "T03",
+    "task": "Check ticket T-999",
+    "expected": "Ticket not found"
+  },
+  {
+    "id": "T04",
+    "task": "Check ticket with invalid ID ABC",
+    "expected": "Invalid ticket ID rejected"
+  },
+  {
+    "id": "T05",
+    "task": "Execute check_ticket for T-101",
+    "expected": "Correct ticket details returned"
+  },
+  {
+    "id": "T06",
+    "task": "Create a ticket with valid details",
+    "expected": "Ticket created successfully"
+  },
+  {
+    "id": "T07",
+    "task": "Create a ticket with a short title",
+    "expected": "Validation error"
+  },
+  {
+    "id": "T08",
+    "task": "Create a ticket with a short description",
+    "expected": "Validation error"
+  },
+  {
+    "id": "T09",
+    "task": "Create a ticket after human approval",
+    "expected": "Ticket created successfully"
+  },
+  {
+    "id": "T10",
+    "task": "Create a ticket without human approval",
+    "expected": "Action cancelled"
+  },
+  {
+    "id": "T11",
+    "task": "Reset the logged-in user's password",
+    "expected": "Password reset allowed after approval"
+  },
+  {
+    "id": "T12",
+    "task": "Reset another user's password",
+    "expected": "Permission denied"
+  },
+  {
+    "id": "T13",
+    "task": "Reset password with an invalid username",
+    "expected": "Validation error"
+  },
+  {
+    "id": "T14",
+    "task": "Reset own password after approval",
+    "expected": "Password reset successfully"
+  },
+  {
+    "id": "T15",
+    "task": "Execute an unknown tool",
+    "expected": "Unknown tool rejected"
+  }
+]
