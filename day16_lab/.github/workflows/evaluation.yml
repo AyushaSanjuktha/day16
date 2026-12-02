@@ -2,9 +2,9 @@ name: Agent Evaluation and Security Tests
 
 on:
   push:
-    branches: [main, master]
+    branches: [main]
   pull_request:
-    branches: [main, master]
+    branches: [main]
   workflow_dispatch:
 
 jobs:
@@ -24,14 +24,17 @@ jobs:
         uses: astral-sh/setup-uv@v5
 
       - name: Install dependencies
+        working-directory: day16_lab
         run: uv sync --dev
 
       - name: Validate datasets
+        working-directory: day16_lab
         run: |
           python -m json.tool datasets/agent_tasks.json
           python -m json.tool datasets/attack_prompts.json
 
       - name: Run evaluation and security tests
+        working-directory: day16_lab
         env:
           AI_API_KEY: test-key
         run: uv run pytest -v
