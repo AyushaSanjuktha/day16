@@ -25,7 +25,7 @@ jobs:
 
       - name: Install dependencies
         working-directory: day16_lab
-        run: uv sync --dev
+        run: uv sync --dev --no-install-project
 
       - name: Validate datasets
         working-directory: day16_lab
